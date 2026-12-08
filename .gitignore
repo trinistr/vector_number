@@ -11,5 +11,8 @@
 .rubocop-*yml
 rubocop-*yml
 
+# do not lock versions for gems
+Gemfile.lock
+
 /doc/*
 !/doc/vector_space.svg
