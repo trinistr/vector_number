@@ -93,10 +93,10 @@ class VectorNumber
           c.round(digits, half: half) # steep:ignore UnresolvedOverloading
         end
       end
-    # :nocov:
+    # simplecov:disable
     else
       new { _1.round(digits, half: half) } # steep:ignore UnresolvedOverloading
     end
-    # :nocov:
+    # simplecov:enable
   end
 end

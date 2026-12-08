@@ -66,9 +66,7 @@ class VectorNumber
     # @type var other : vector_instance
     size.eql?(other.size) && @data.eql?(other.instance_variable_get(:@data))
   rescue NoMethodError => e
-    # :nocov:
-    raise unless e.receiver.equal?(other)
-    # :nocov:
+    raise unless e.receiver.equal?(other) # simplecov:disable
 
     # Should only happen if `other.class` is undefined.
     false
