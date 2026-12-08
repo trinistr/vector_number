@@ -874,13 +874,13 @@ RSpec.describe VectorNumber, :aggregate_failures do
         it "returns quotient rounded up" do
           expect(result).to eq number.ceildiv(value)
         end
-      # :nocov:
+      # simplecov:disable
       else
         it "raises NoMethodError" do
           expect { result }.to raise_error(NoMethodError)
         end
       end
-      # :nocov:
+      # simplecov:enable
     end
 
     context "when dividing Float or Rational by a real vector number" do
